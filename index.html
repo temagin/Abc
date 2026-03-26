@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АТЕ Експертна Система (Офлайн)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>АТЕ Експертна Система</h1>
+    <div class="actions" id="topActions"></div>
+  </header>
+
+  <main class="layout">
+    <aside class="left-panel" id="leftPanel"></aside>
+
+    <section class="center-panel">
+      <div class="module-header">
+        <h2 id="moduleTitle">Начало</h2>
+        <p id="moduleSubtitle">Професионална офлайн работна среда за вещо лице по автотехническа експертиза.</p>
+      </div>
+      <div id="moduleContent" class="module-content"></div>
+    </section>
+
+    <aside class="right-panel" id="rightPanel"></aside>
+  </main>
+
+  <template id="warningBoxTemplate">
+    <div class="warning-box">
+      <h3>Предупреждения</h3>
+      <ul></ul>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
